@@ -341,7 +341,6 @@ const _legacyFiles = [
 ];
 
 extension _StringEx on String {
-  // ignore: avoid_positional_boolean_parameters
   String replaceAllIf(bool condition, String from, String replace) {
     if (!condition) {
       return this;

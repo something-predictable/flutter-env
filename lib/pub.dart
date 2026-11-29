@@ -24,7 +24,7 @@ app:
 
 environment:
   flutter: $flutterVersion
-  sdk: ^3.13.3
+  sdk: ^3.14.0
 
 dependencies:
   flutter:
@@ -182,7 +182,6 @@ final class PackageInfo {
     this.domain,
     this.description,
     this.topics,
-    // ignore: avoid_positional_boolean_parameters
     this.portrait,
     this.platforms,
     this.permissions,
